@@ -1,1 +1,1 @@
-window.versionDay = 3.8;
+window.versionDay = 3.9;
